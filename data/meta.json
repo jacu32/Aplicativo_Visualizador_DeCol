@@ -1,0 +1,156 @@
+{
+ "Edge_Area": {
+  "archivo": "Area_Edge_Area_1985_2025.csv",
+  "anios": [
+   1985,
+   2025
+  ],
+  "filas": 1448454,
+  "saltos_total": [
+   1987,
+   1988
+  ],
+  "saltos_clase": {
+   "7": [
+    1988
+   ],
+   "8": [
+    1988,
+    2002
+   ]
+  }
+ },
+ "Edge_Age": {
+  "archivo": "Area_Edge_Age_1985_2025.csv",
+  "anios": [
+   1985,
+   2025
+  ],
+  "filas": 2957024,
+  "saltos_total": [
+   1987,
+   2025
+  ],
+  "saltos_clase": {}
+ },
+ "Iso_1000ha": {
+  "archivo": "Area_Iso_1000ha_1985_2025.csv",
+  "anios": [
+   1985,
+   2025
+  ],
+  "filas": 299140,
+  "saltos_total": [
+   2025
+  ],
+  "saltos_clase": {}
+ },
+ "Morfologia": {
+  "archivo": "Area_Morfologia_1985_2025.csv",
+  "anios": [
+   1985,
+   2025
+  ],
+  "filas": 1066503,
+  "saltos_total": [
+   2011
+  ],
+  "saltos_clase": {
+   "2": [
+    2011
+   ],
+   "3": [
+    1987,
+    2011
+   ],
+   "4": [
+    2011
+   ],
+   "5": [
+    2011,
+    2025
+   ],
+   "6": [
+    1988,
+    2011
+   ]
+  }
+ },
+ "Tamano_Parche": {
+  "archivo": "Area_Tamano_Parche_1985_2025_Nacional.csv",
+  "anios": [
+   1985,
+   2025
+  ],
+  "filas": 933136,
+  "saltos_total": [
+   2025
+  ],
+  "saltos_clase": {
+   "3": [
+    2025
+   ],
+   "6": [
+    2025
+   ],
+   "8": [
+    2025
+   ],
+   "10": [
+    2025
+   ],
+   "11": [
+    2025
+   ]
+  }
+ },
+ "Veg_Secundaria": {
+  "archivo": "Area_Veg_Secundaria_Edad_1987_2025_Nacional.csv",
+  "anios": [
+   1987,
+   2025
+  ],
+  "filas": 2368050,
+  "saltos_total": [],
+  "saltos_clase": {}
+ },
+ "N_Parches": {
+  "archivo": "N_Parches_Nacional_1985_2025.csv",
+  "anios": [
+   1985,
+   2025
+  ],
+  "filas": 933136,
+  "saltos_total": [
+   2025
+  ],
+  "saltos_clase": {
+   "3": [
+    2025
+   ],
+   "4": [
+    2025
+   ],
+   "6": [
+    2025
+   ],
+   "8": [
+    2025
+   ]
+  }
+ },
+ "parches_exactos": {
+  "saltos_total": [
+   1993,
+   2025
+  ],
+  "saltos_media": [
+   1991,
+   1993,
+   2025
+  ]
+ },
+ "transiciones": [
+  "Tamano_Parche"
+ ]
+}
